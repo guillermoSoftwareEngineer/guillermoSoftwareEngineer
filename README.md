@@ -1,6 +1,6 @@
 <h1 align="center">Guillermo Vásquez</h1>
 <p align="center">
-  Arquitecto de Sistemas · Ingeniero de Sistemas Aplicados
+  Ingeniero de Software · Electrónica de Potencia e IoT
 </p>
 
 <p align="center">
@@ -18,13 +18,11 @@
 
 ## Sobre mí
 
-No solo codifico. **Arquitecto sistemas.**
+Soy ingeniero de software recién graduado y estoy buscando mi **primer empleo en desarrollo de software**.
 
-Vengo de la **Electrónica de Potencia y la Instrumentación Industrial** — eso significa que mi forma de pensar el software no nace en el navegador, nace en el sistema completo: cómo interactúan los componentes, dónde se rompen bajo estrés, y qué pasa cuando algo falla a las 3 a.m. sin nadie mirando.
+Vengo de la **Electrónica de Potencia y la Instrumentación Industrial**: más de 10 años trabajando con equipos reales. Eso significa que mi forma de pensar el software nace en el sistema completo: cómo interactúan los componentes, dónde se rompen bajo estrés y qué pasa cuando algo falla a las 3 a.m. sin nadie mirando.
 
-Hoy aplico esa misma disciplina a la **arquitectura de software, IoT y Edge Computing**, con un enfoque claro en eliminar la fricción entre lo que el negocio necesita y lo que la tecnología puede entregar. No me interesa que el código simplemente "compile" — me interesa que el sistema **resista el escrutinio del equipo más pesado** y siga funcionando cuando todo lo demás se cae.
-
-El mercado no necesita otro "apasionado desarrollador" que sabe configurar un framework de moda. Necesita motores que empujen la máquina del valor.
+Hoy aplico esa disciplina al desarrollo con **Angular y TypeScript** y a proyectos de **IoT con ESP32**. Me interesa que lo que construyo sea claro para quien lo usa, que esté probado y que esté bien documentado, incluidos los errores que tuve y cómo los resolví.
 
 ---
 
@@ -34,10 +32,10 @@ El mercado no necesita otro "apasionado desarrollador" que sabe configurar un fr
   <tr>
     <td valign="top" width="55%">
       <ul>
-        <li><b>Arquitectura de sistemas</b> — diseño orientado a resiliencia, no solo a features</li>
-        <li><b>IoT & Edge Computing</b> — desde el sensor hasta el dashboard, sin cajas negras</li>
-        <li><b>Hiper-optimización de flujos</b> — si no aporta velocidad o ROI real, se elimina</li>
-        <li><b>Traducción técnica-negocio</b> — hablo en latencia, costos AWS y escalabilidad, no solo en sintaxis</li>
+        <li><b>Desarrollo frontend</b> — Angular y TypeScript, con validación de datos y pruebas unitarias</li>
+        <li><b>IoT y sistemas embebidos</b> — del dispositivo (ESP32) al backend, con la lógica a la vista</li>
+        <li><b>Conocimiento del dominio eléctrico</b> — entiendo los problemas reales de sistemas de potencia y los llevo al software</li>
+        <li><b>Documentación honesta</b> — cada proyecto explica qué hace, qué falló y cómo se resolvió</li>
       </ul>
     </td>
     <td valign="top" width="45%" align="center">
@@ -50,30 +48,57 @@ El mercado no necesita otro "apasionado desarrollador" que sabe configurar un fr
 
 ## Stack y herramientas
 
+Lo que uso en mis proyectos:
+
 <p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+Estoy aprendiendo:
+
+<p>
+  <img src="https://img.shields.io/badge/Python_(básico)-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_(en_formación)-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+<!--
+  Insignias que tenías en el README anterior y que quité porque no las he podido respaldar con proyectos.
+  Si las usas de verdad en un proyecto que puedas mostrar, vuelve a ponerlas arriba:
+
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-</p>
+-->
 
 ---
 
-## Arquitecturas en producción
+## Proyectos destacados
 
-**[Portafolio Técnico 2026](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)**
-Next.js 16 + TypeScript + Prisma ORM, con SEO estructurado (JSON-LD) y sistema de diseño propio. No es una landing page — es la demostración del enfoque: arquitectura primero, estética después.
+**[Calculadora de sistemas eléctricos](https://guillermosoftwareengineer.github.io/calculadora2025/#/)** · [Código](https://github.com/guillermoSoftwareEngineer/calculadora2025)
+Aplicación web para resolver magnitudes de circuitos monofásicos, trifásicos, con factor de potencia y con reactancias. Angular 17 (componentes standalone) y TypeScript, validación de entradas, manejo de casos límite y pruebas unitarias con Jasmine y Karma. Nace de mi experiencia en campo.
+
+<!-- VERIFICAR antes de publicar: si ya subiste a GitHub la versión con pruebas de coherencia física, fórmulas en KaTeX y flujo guiado, añádelo aquí. Solo si está en el repositorio. -->
 
 **[GTech·Device — Sistema IoT RFID (ESP32)](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)**
-De MVP funcional a sistema robusto: máquina de estados, cola de eventos offline con cero pérdida de datos, gestión de tarjetas vía EEPROM sin recompilar firmware, y backend serverless con Google Apps Script. La versión 2 está documentada de punta a punta, incluyendo los fallos reales y cómo se resolvieron.
+Control con tarjetas RFID: máquina de estados en el firmware, cola de eventos para operar sin conexión, gestión de tarjetas desde EEPROM sin recompilar el firmware y backend serverless con Google Apps Script. La versión 2 está documentada de punta a punta, incluidos los fallos reales y cómo se resolvieron.
+
+<!-- VERIFICAR antes de publicar: describe la cola offline solo si cortaste el Wi-Fi y confirmaste que no hay pérdidas ni duplicados. Si no lo has probado, borra esa parte de la frase. -->
+
+**[Portafolio técnico 2026](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)**
+Reúne mis proyectos con su documentación.
+
+<!-- VERIFICAR antes de publicar: el README anterior decía «Next.js 16 + TypeScript + Prisma ORM, con SEO estructurado (JSON-LD) y sistema de diseño propio». Si eso es cierto y puedes mostrarlo, añádelo aquí. -->
 
 ---
 
@@ -90,7 +115,7 @@ De MVP funcional a sistema robusto: máquina de estados, cola de eventos offline
 
 ## Hablemos
 
-Si tu equipo necesita modernizar infraestructura, ordenar un sistema caótico, o simplemente quitarle fricción a algo que ya debería funcionar mejor — ahí es donde aporto.
+Busco mi primer empleo como desarrollador de software. Si tu equipo contrata perfiles junior y valora a alguien que entiende tanto el hardware como el software, con gusto conversamos.
 
 - **Correo:** <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a>
 - **LinkedIn:** https://www.linkedin.com/in/guillermovasbendev/
@@ -109,7 +134,7 @@ Si tu equipo necesita modernizar infraestructura, ordenar un sistema caótico, o
 
 <h1 align="center">Guillermo Vásquez</h1>
 <p align="center">
-  Systems Architect · Applied Systems Engineer
+  Software Engineer · Power Electronics and IoT
 </p>
 
 <p align="center">
@@ -122,26 +147,24 @@ Si tu equipo necesita modernizar infraestructura, ordenar un sistema caótico, o
 
 ### About me
 
-I don't just code. **I architect systems.**
+I'm a recently graduated software engineer looking for my **first software development job**.
 
-I come from **Power Electronics and Industrial Instrumentation** — which means my way of thinking about software doesn't start in the browser, it starts with the whole system: how components interact, where they break under stress, and what happens when something fails at 3 a.m. with no one watching.
+I come from **Power Electronics and Industrial Instrumentation**: more than 10 years working with real equipment. That means my way of thinking about software starts with the whole system: how components interact, where they break under stress, and what happens when something fails at 3 a.m. with no one watching.
 
-Today I apply that same discipline to **software architecture, IoT, and Edge Computing**, with a clear focus on removing the friction between what the business needs and what technology can deliver. I'm not interested in code that simply "compiles" — I care about systems that **hold up under the scrutiny of the toughest team** and keep running when everything else goes down.
-
-The market doesn't need another "passionate developer" who knows how to configure the trendy framework. It needs engines that push the value machine forward.
+Today I apply that discipline to development with **Angular and TypeScript** and to **IoT projects with ESP32**. I care that what I build is clear to the person using it, tested, and well documented, including the mistakes I made and how I fixed them.
 
 ---
 
-### Where I add value
+### Where I can contribute
 
 <table width="100%">
   <tr>
     <td valign="top" width="55%">
       <ul>
-        <li><b>Systems architecture</b> — designed for resilience, not just features</li>
-        <li><b>IoT & Edge Computing</b> — from sensor to dashboard, no black boxes</li>
-        <li><b>Flow hyper-optimization</b> — if it doesn't add speed or real ROI, it gets cut</li>
-        <li><b>Tech-to-business translation</b> — I speak in latency, AWS costs, and scalability, not just syntax</li>
+        <li><b>Frontend development</b> — Angular and TypeScript, with data validation and unit tests</li>
+        <li><b>IoT and embedded systems</b> — from the device (ESP32) to the backend, with the logic in plain sight</li>
+        <li><b>Electrical domain knowledge</b> — I understand real power-systems problems and bring them into software</li>
+        <li><b>Honest documentation</b> — every project explains what it does, what failed and how it was solved</li>
       </ul>
     </td>
     <td valign="top" width="45%" align="center">
@@ -154,30 +177,40 @@ The market doesn't need another "passionate developer" who knows how to configur
 
 ### Stack & tools
 
+What I use in my projects:
+
 <p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+Currently learning:
+
+<p>
+  <img src="https://img.shields.io/badge/Python_(basic)-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_(learning)-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
 ---
 
-### Architectures in production
+### Featured projects
+
+**[Electrical systems calculator](https://guillermosoftwareengineer.github.io/calculadora2025/#/)** · [Code](https://github.com/guillermoSoftwareEngineer/calculadora2025)
+A web app that solves quantities for single-phase and three-phase circuits, power factor and reactances. Angular 17 (standalone components) and TypeScript, input validation, edge-case handling and unit tests with Jasmine and Karma. Built from my field experience.
+
+**[GTech·Device — RFID IoT system (ESP32)](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)**
+RFID card control: state machine in the firmware, event queue to work offline, card management from EEPROM without re-flashing the firmware, and a serverless backend on Google Apps Script. Version 2 is documented end to end, including the real failures and how they were solved.
 
 **[2026 Technical Portfolio](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)**
-Next.js 16 + TypeScript + Prisma ORM, with structured SEO (JSON-LD) and a custom design system. It's not a landing page — it's proof of the approach: architecture first, aesthetics second.
-
-**[GTech·Device — RFID IoT System (ESP32)](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)**
-From working MVP to robust system: state machine, offline event queue with zero data loss, EEPROM-based card management without re-flashing firmware, and a serverless backend on Google Apps Script. Version 2 is documented end to end, including the real failures and how they were resolved.
+Gathers my projects with their documentation.
 
 ---
 
@@ -194,7 +227,7 @@ From working MVP to robust system: state machine, offline event queue with zero 
 
 ### Let's talk
 
-If your team needs to modernize infrastructure, bring order to a chaotic system, or simply remove friction from something that should already work better — that's where I add value.
+I'm looking for my first job as a software developer. If your team hires junior profiles and values someone who understands both hardware and software, I'd be glad to talk.
 
 - **Email:** <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a>
 - **LinkedIn:** https://www.linkedin.com/in/guillermovasbendev/
