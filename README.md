@@ -31,12 +31,12 @@ Hoy aplico esa disciplina al desarrollo con **Angular y TypeScript** y a proyect
 <table width="100%">
   <tr>
     <td valign="top" width="55%">
-      <ul>
-        <li><b>Desarrollo frontend</b> — Angular y TypeScript, con validación de datos y pruebas unitarias</li>
-        <li><b>IoT y sistemas embebidos</b> — del dispositivo (ESP32) al backend, con la lógica a la vista</li>
-        <li><b>Conocimiento del dominio eléctrico</b> — entiendo los problemas reales de sistemas de potencia y los llevo al software</li>
-        <li><b>Documentación honesta</b> — cada proyecto explica qué hace, qué falló y cómo se resolvió</li>
-      </ul>
+      
+        <b>Desarrollo frontend</b> — Angular y TypeScript, con validación de datos y pruebas unitarias<br><br>
+        <b>IoT y sistemas embebidos</b> — del dispositivo (ESP32) al backend, con la lógica a la vista<br><br>
+        <b>Conocimiento del dominio eléctrico</b> — entiendo los problemas reales de sistemas de potencia y los llevo al software<br><br>
+        <b>Documentación honesta</b> — cada proyecto explica qué hace, qué falló y cómo se resolvió
+      
     </td>
     <td valign="top" width="45%" align="center">
       <img src="https://raw.githubusercontent.com/guillermoSoftwareEngineer/assets/main/gift/githubReadmeconLogo.gif" width="90%" />
@@ -117,10 +117,12 @@ Reúne mis proyectos con su documentación.
 
 Busco mi primer empleo como desarrollador de software. Si tu equipo contrata perfiles junior y valora a alguien que entiende tanto el hardware como el software, con gusto conversamos.
 
-- **Correo:** <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a>
-- **LinkedIn:** https://www.linkedin.com/in/guillermovasbendev/
-- **Portafolio:** https://guillermosoftwareengineer.github.io/architect_portfolio_2026/
-- **Platzi:** https://platzi.com/p/guillermovasben11/
+<p>
+**Correo:** <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a><br>
+**LinkedIn:** https://www.linkedin.com/in/guillermovasbendev/<br>
+**Portafolio:** https://guillermosoftwareengineer.github.io/architect_portfolio_2026/<br>
+**Platzi:** https://platzi.com/p/guillermovasben11/
+</p>
 
 <br>
 
@@ -160,12 +162,12 @@ Today I apply that discipline to development with **Angular and TypeScript** and
 <table width="100%">
   <tr>
     <td valign="top" width="55%">
-      <ul>
-        <li><b>Frontend development</b> — Angular and TypeScript, with data validation and unit tests</li>
-        <li><b>IoT and embedded systems</b> — from the device (ESP32) to the backend, with the logic in plain sight</li>
-        <li><b>Electrical domain knowledge</b> — I understand real power-systems problems and bring them into software</li>
-        <li><b>Honest documentation</b> — every project explains what it does, what failed and how it was solved</li>
-      </ul>
+      
+        <b>Frontend development</b> — Angular and TypeScript, with data validation and unit tests<br><br>
+        <b>IoT and embedded systems</b> — from the device (ESP32) to the backend, with the logic in plain sight<br><br>
+        <b>Electrical domain knowledge</b> — I understand real power-systems problems and bring them into software<br><br>
+        <b>Honest documentation</b> — every project explains what it does, what failed and how it was solved
+      
     </td>
     <td valign="top" width="45%" align="center">
       <img src="https://raw.githubusercontent.com/guillermoSoftwareEngineer/assets/main/gift/githubReadmeconLogo.gif" width="90%" />
@@ -229,9 +231,11 @@ Gathers my projects with their documentation.
 
 I'm looking for my first job as a software developer. If your team hires junior profiles and values someone who understands both hardware and software, I'd be glad to talk.
 
-- **Email:** <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a>
-- **LinkedIn:** https://www.linkedin.com/in/guillermovasbendev/
-- **Portfolio:** https://guillermosoftwareengineer.github.io/architect_portfolio_2026/
-- **Platzi:** https://platzi.com/p/guillermovasben11/
+<p>
+**Email:** <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a><br>
+**LinkedIn:** https://www.linkedin.com/in/guillermovasbendev/<br>
+**Portfolio:** https://guillermosoftwareengineer.github.io/architect_portfolio_2026/<br>
+**Platzi:** https://platzi.com/p/guillermovasben11/
+</p>
 
 </details>
