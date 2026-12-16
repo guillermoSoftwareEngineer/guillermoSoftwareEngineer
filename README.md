@@ -34,7 +34,7 @@ Hoy aplico esa disciplina al desarrollo con **Angular y TypeScript** y a proyect
 <b>Desarrollo frontend</b> — Angular y TypeScript, con validación de datos y pruebas unitarias<br><br>
 <b>IoT y sistemas embebidos</b> — del dispositivo (ESP32) al backend, con la lógica a la vista<br><br>
 <b>Conocimiento del dominio eléctrico</b> — entiendo los problemas reales de sistemas de potencia y los llevo al software<br><br>
-<b>Documentación honesta</b> — cada proyecto explica qué hace, qué falló y cómo se resolvió
+<b>Documentación honesta</b> — explico qué hace el proyecto, qué falló y cómo lo resolví
 </td>
     <td valign="top" width="45%" align="center">
       <img src="https://raw.githubusercontent.com/guillermoSoftwareEngineer/assets/main/gift/githubReadmeconLogo.gif" width="90%" />
@@ -68,35 +68,18 @@ Estoy aprendiendo:
   <img src="https://img.shields.io/badge/SQL_(en_formación)-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-<!--
-  Insignias que tenías en el README anterior y que quité porque no las he podido respaldar con proyectos.
-  Si las usas de verdad en un proyecto que puedas mostrar, vuelve a ponerlas arriba:
-
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
--->
-
 ---
 
 ## Proyectos destacados
 
 **[Calculadora de sistemas eléctricos](https://guillermosoftwareengineer.github.io/calculadora2025/#/)** · [Código](https://github.com/guillermoSoftwareEngineer/calculadora2025)
-Aplicación web para resolver magnitudes de circuitos monofásicos, trifásicos, con factor de potencia y con reactancias. Angular 17 (componentes standalone) y TypeScript, validación de entradas, manejo de casos límite y pruebas unitarias con Jasmine y Karma. Nace de mi experiencia en campo.
+Aplicación web para resolver magnitudes de circuitos monofásicos, trifásicos, con factor de potencia y con reactancias. Angular 17 (componentes standalone) y TypeScript, validación de entradas, manejo de casos límite y pruebas con Jasmine y Karma, incluidas pruebas de coherencia física de los resultados. Nace de mi experiencia en campo.
 
-<!-- VERIFICAR antes de publicar: si ya subiste a GitHub la versión con pruebas de coherencia física, fórmulas en KaTeX y flujo guiado, añádelo aquí. Solo si está en el repositorio. -->
-
-**[GTech·Device — Sistema IoT RFID (ESP32)](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)**
-Control con tarjetas RFID: máquina de estados en el firmware, cola de eventos para operar sin conexión, gestión de tarjetas desde EEPROM sin recompilar el firmware y backend serverless con Google Apps Script. La versión 2 está documentada de punta a punta, incluidos los fallos reales y cómo se resolvieron.
-
-<!-- VERIFICAR antes de publicar: describe la cola offline solo si cortaste el Wi-Fi y confirmaste que no hay pérdidas ni duplicados. Si no lo has probado, borra esa parte de la frase. -->
+**[GTech·Device — Sistema IoT RFID (ESP32)](https://github.com/guillermoSoftwareEngineer/gtech-device-v2)** · [Versión 1](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)
+Control con tarjetas RFID: máquina de estados en el firmware, cola de eventos en memoria para cuando no hay conexión, gestión de tarjetas desde EEPROM sin recompilar el firmware y backend serverless con Google Apps Script. La versión 1 incluye la documentación de arquitectura, firmware y reportes.
 
 **[Portafolio técnico 2026](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)**
 Reúne mis proyectos con su documentación.
-
-<!-- VERIFICAR antes de publicar: el README anterior decía «Next.js 16 + TypeScript + Prisma ORM, con SEO estructurado (JSON-LD) y sistema de diseño propio». Si eso es cierto y puedes mostrarlo, añádelo aquí. -->
 
 ---
 
@@ -163,7 +146,7 @@ Today I apply that discipline to development with **Angular and TypeScript** and
 <b>Frontend development</b> — Angular and TypeScript, with data validation and unit tests<br><br>
 <b>IoT and embedded systems</b> — from the device (ESP32) to the backend, with the logic in plain sight<br><br>
 <b>Electrical domain knowledge</b> — I understand real power-systems problems and bring them into software<br><br>
-<b>Honest documentation</b> — every project explains what it does, what failed and how it was solved
+<b>Honest documentation</b> — I explain what the project does, what failed and how I solved it
 </td>
     <td valign="top" width="45%" align="center">
       <img src="https://raw.githubusercontent.com/guillermoSoftwareEngineer/assets/main/gift/githubReadmeconLogo.gif" width="90%" />
@@ -202,10 +185,10 @@ Currently learning:
 ### Featured projects
 
 **[Electrical systems calculator](https://guillermosoftwareengineer.github.io/calculadora2025/#/)** · [Code](https://github.com/guillermoSoftwareEngineer/calculadora2025)
-A web app that solves quantities for single-phase and three-phase circuits, power factor and reactances. Angular 17 (standalone components) and TypeScript, input validation, edge-case handling and unit tests with Jasmine and Karma. Built from my field experience.
+A web app that solves quantities for single-phase and three-phase circuits, power factor and reactances. Angular 17 (standalone components) and TypeScript, input validation, edge-case handling and tests with Jasmine and Karma, including physical-consistency checks on the results. Built from my field experience.
 
-**[GTech·Device — RFID IoT system (ESP32)](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)**
-RFID card control: state machine in the firmware, event queue to work offline, card management from EEPROM without re-flashing the firmware, and a serverless backend on Google Apps Script. Version 2 is documented end to end, including the real failures and how they were solved.
+**[GTech·Device — RFID IoT system (ESP32)](https://github.com/guillermoSoftwareEngineer/gtech-device-v2)** · [Version 1](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)
+RFID card control: state machine in the firmware, in-memory event queue for when there is no connection, card management from EEPROM without re-flashing the firmware, and a serverless backend on Google Apps Script. Version 1 includes the architecture, firmware and reporting documentation.
 
 **[2026 Technical Portfolio](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)**
 Gathers my projects with their documentation.
