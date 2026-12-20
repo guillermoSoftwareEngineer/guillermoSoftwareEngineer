@@ -1,6 +1,6 @@
 <h1 align="center">Guillermo Vásquez</h1>
 <p align="center">
-  Ingeniero de Software · Electrónica de Potencia e IoT
+  Ingeniero de Software · Frontend e IoT
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  🇪🇸 Español (default) ·
+  🇪🇸 Español ·
   <a href="#english-version">🇺🇸 English version</a>
 </p>
 
@@ -18,11 +18,11 @@
 
 ## Sobre mí
 
-Soy ingeniero de software recién graduado y estoy buscando mi **primer empleo en desarrollo de software**.
+Soy ingeniero de software recién graduado y busco mi **primer empleo en desarrollo de software**.
 
-Vengo de la **Electrónica de Potencia y la Instrumentación Industrial**: más de 10 años trabajando con equipos reales. Eso significa que mi forma de pensar el software nace en el sistema completo: cómo interactúan los componentes, dónde se rompen bajo estrés y qué pasa cuando algo falla a las 3 a.m. sin nadie mirando.
+Desarrollo con **Angular y TypeScript** y hago proyectos de **IoT con ESP32**. Me importa que lo que construyo sea claro para quien lo usa, que esté probado y que explique qué falló y cómo lo resolví.
 
-Hoy aplico esa disciplina al desarrollo con **Angular y TypeScript** y a proyectos de **IoT con ESP32**. Me interesa que lo que construyo sea claro para quien lo usa, que esté probado y que esté bien documentado, incluidos los errores que tuve y cómo los resolví.
+Antes trabajé más de 10 años en electrónica, y eso me ayuda a entender cómo se comporta el software cuando depende de un equipo real.
 
 ---
 
@@ -31,10 +31,9 @@ Hoy aplico esa disciplina al desarrollo con **Angular y TypeScript** y a proyect
 <table width="100%">
   <tr>
     <td valign="top" width="55%">
-<b>Desarrollo frontend</b> — Angular y TypeScript, con validación de datos y pruebas unitarias<br><br>
-<b>IoT y sistemas embebidos</b> — del dispositivo (ESP32) al backend, con la lógica a la vista<br><br>
-<b>Conocimiento del dominio eléctrico</b> — entiendo los problemas reales de sistemas de potencia y los llevo al software<br><br>
-<b>Documentación honesta</b> — explico qué hace el proyecto, qué falló y cómo lo resolví
+<b>Desarrollo frontend</b> — Angular y TypeScript, con validación de datos y pruebas<br><br>
+<b>IoT y sistemas embebidos</b> — del dispositivo (ESP32) al backend<br><br>
+<b>Documentación honesta</b> — explico qué hace el proyecto, qué falló y qué falta
 </td>
     <td valign="top" width="45%" align="center">
       <img src="https://raw.githubusercontent.com/guillermoSoftwareEngineer/assets/main/gift/githubReadmeconLogo.gif" width="90%" />
@@ -65,7 +64,7 @@ Estoy aprendiendo:
 
 <p>
   <img src="https://img.shields.io/badge/Python_(básico)-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_(en_formación)-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_(básico)-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
 ---
@@ -73,30 +72,19 @@ Estoy aprendiendo:
 ## Proyectos destacados
 
 **[Calculadora de sistemas eléctricos](https://guillermosoftwareengineer.github.io/calculadora2025/#/)** · [Código](https://github.com/guillermoSoftwareEngineer/calculadora2025)
-Aplicación web para resolver magnitudes de circuitos monofásicos, trifásicos, con factor de potencia y con reactancias. Angular 17 (componentes standalone) y TypeScript, validación de entradas, manejo de casos límite y pruebas con Jasmine y Karma, incluidas pruebas de coherencia física de los resultados. Nace de mi experiencia en campo.
+Aplicación web para resolver magnitudes de circuitos monofásicos y trifásicos, factor de potencia y reactancias. Angular 17 y TypeScript, con validación de entradas y pruebas con Jasmine y Karma. Nació de cálculos que necesitaba en mi trabajo.
 
-**[GTech·Device — Sistema IoT RFID (ESP32)](https://github.com/guillermoSoftwareEngineer/gtech-device-v2)** · [Versión 1](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)
-Control con tarjetas RFID: máquina de estados en el firmware, cola de eventos en memoria para cuando no hay conexión, gestión de tarjetas desde EEPROM sin recompilar el firmware y backend serverless con Google Apps Script. La versión 1 incluye la documentación de arquitectura, firmware y reportes.
+**[GTech·Device — Control de acceso RFID con ESP32](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)** · [Versión 2, en desarrollo](https://github.com/guillermoSoftwareEngineer/gtech-device-v2)
+Simulado en Wokwi. El ESP32 valida tarjetas RFID, envía cada evento por HTTP a Google Apps Script y lo registra en Google Sheets, con un panel web y reportes en PDF con Python. La versión 2 agrega una máquina de estados, una cola de eventos en memoria y tarjetas guardadas en EEPROM.
 
-**[Portafolio técnico 2026](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)**
-Reúne mis proyectos con su documentación.
-
----
-
-## Estadísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=guillermoSoftwareEngineer&show_icons=true&theme=dark&hide_border=true&cache_seconds=21600" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guillermoSoftwareEngineer&layout=compact&theme=dark&hide_border=true&cache_seconds=21600" />
-</p>
+**[Portafolio técnico 2026](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)** · [Código](https://github.com/guillermoSoftwareEngineer/architect_portfolio_2026)
+Next.js, React y three.js. Reúne mis proyectos con su bitácora de desarrollo.
 
 ---
 
 ## Hablemos
 
-Busco mi primer empleo como desarrollador de software. Si tu equipo contrata perfiles junior y valora a alguien que entiende tanto el hardware como el software, con gusto conversamos.
+Busco mi primer empleo como desarrollador de software: frontend, IoT o integración de hardware y software. Si tu equipo contrata perfiles junior y valora a alguien que entiende el hardware y el software, con gusto conversamos.
 
 <p>
 <b>Correo:</b> <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a><br>
@@ -105,9 +93,6 @@ Busco mi primer empleo como desarrollador de software. Si tu equipo contrata per
 <b>Platzi:</b> https://platzi.com/p/guillermovasben11/
 </p>
 
-<br>
-
----
 ---
 
 <a name="english-version"></a>
@@ -115,106 +100,28 @@ Busco mi primer empleo como desarrollador de software. Si tu equipo contrata per
 <details>
 <summary><h2>🇺🇸 Click here to read the English version</h2></summary>
 
-<h1 align="center">Guillermo Vásquez</h1>
-<p align="center">
-  Software Engineer · Power Electronics and IoT
-</p>
-
-<p align="center">
-  <a href="https://guillermosoftwareengineer.github.io/architect_portfolio_2026/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/guillermovasbendev/">LinkedIn</a> ·
-  <a href="mailto:guillermovasbendev@gmail.com">Contact</a>
-</p>
-
----
-
 ### About me
 
 I'm a recently graduated software engineer looking for my **first software development job**.
 
-I come from **Power Electronics and Industrial Instrumentation**: more than 10 years working with real equipment. That means my way of thinking about software starts with the whole system: how components interact, where they break under stress, and what happens when something fails at 3 a.m. with no one watching.
+I build with **Angular and TypeScript** and work on **IoT projects with ESP32**. I care that what I build is clear to its users, tested, and explains what failed and how I fixed it.
 
-Today I apply that discipline to development with **Angular and TypeScript** and to **IoT projects with ESP32**. I care that what I build is clear to the person using it, tested, and well documented, including the mistakes I made and how I fixed them.
-
----
-
-### Where I can contribute
-
-<table width="100%">
-  <tr>
-    <td valign="top" width="55%">
-<b>Frontend development</b> — Angular and TypeScript, with data validation and unit tests<br><br>
-<b>IoT and embedded systems</b> — from the device (ESP32) to the backend, with the logic in plain sight<br><br>
-<b>Electrical domain knowledge</b> — I understand real power-systems problems and bring them into software<br><br>
-<b>Honest documentation</b> — I explain what the project does, what failed and how I solved it
-</td>
-    <td valign="top" width="45%" align="center">
-      <img src="https://raw.githubusercontent.com/guillermoSoftwareEngineer/assets/main/gift/githubReadmeconLogo.gif" width="90%" />
-    </td>
-  </tr>
-</table>
-
----
-
-### Stack & tools
-
-What I use in my projects:
-
-<p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
-Currently learning:
-
-<p>
-  <img src="https://img.shields.io/badge/Python_(basic)-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_(learning)-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
----
+Before that I spent more than 10 years in electronics, which helps me understand how software behaves when it depends on real equipment.
 
 ### Featured projects
 
 **[Electrical systems calculator](https://guillermosoftwareengineer.github.io/calculadora2025/#/)** · [Code](https://github.com/guillermoSoftwareEngineer/calculadora2025)
-A web app that solves quantities for single-phase and three-phase circuits, power factor and reactances. Angular 17 (standalone components) and TypeScript, input validation, edge-case handling and tests with Jasmine and Karma, including physical-consistency checks on the results. Built from my field experience.
+A web app for single-phase and three-phase circuits, power factor and reactances. Angular 17 and TypeScript, with input validation and tests with Jasmine and Karma. It grew out of calculations I needed at work.
 
-**[GTech·Device — RFID IoT system (ESP32)](https://github.com/guillermoSoftwareEngineer/gtech-device-v2)** · [Version 1](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)
-RFID card control: state machine in the firmware, in-memory event queue for when there is no connection, card management from EEPROM without re-flashing the firmware, and a serverless backend on Google Apps Script. Version 1 includes the architecture, firmware and reporting documentation.
+**[GTech·Device — RFID access control with ESP32](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)** · [Version 2, in progress](https://github.com/guillermoSoftwareEngineer/gtech-device-v2)
+Simulated in Wokwi. The ESP32 validates RFID cards, sends each event over HTTP to Google Apps Script and logs it in Google Sheets, with a web dashboard and PDF reports in Python. Version 2 adds a state machine, an in-memory event queue and cards stored in EEPROM.
 
-**[2026 Technical Portfolio](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)**
-Gathers my projects with their documentation.
-
----
-
-### Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=guillermoSoftwareEngineer&show_icons=true&theme=dark&hide_border=true&cache_seconds=21600" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guillermoSoftwareEngineer&layout=compact&theme=dark&hide_border=true&cache_seconds=21600" />
-</p>
-
----
+**[2026 Technical Portfolio](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)** · [Code](https://github.com/guillermoSoftwareEngineer/architect_portfolio_2026)
+Next.js, React and three.js. My projects with their development logs.
 
 ### Let's talk
 
-I'm looking for my first job as a software developer. If your team hires junior profiles and values someone who understands both hardware and software, I'd be glad to talk.
-
-<p>
-<b>Email:</b> <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a><br>
-<b>LinkedIn:</b> https://www.linkedin.com/in/guillermovasbendev/<br>
-<b>Portfolio:</b> https://guillermosoftwareengineer.github.io/architect_portfolio_2026/<br>
-<b>Platzi:</b> https://platzi.com/p/guillermovasben11/
-</p>
+I'm looking for my first job as a software developer: frontend, IoT or hardware–software integration.
+<b>Email:</b> <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a> · <b>LinkedIn:</b> https://www.linkedin.com/in/guillermovasbendev/
 
 </details>
