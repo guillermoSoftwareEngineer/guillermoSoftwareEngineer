@@ -1,6 +1,5 @@
-<h1 align="center">Guillermo Vásquez</h1>
 <p align="center">
-  Ingeniero de Software · Frontend e IoT
+  <img src="https://raw.githubusercontent.com/guillermoSoftwareEngineer/assets/main/gift/githubReadmeconLogo.gif" alt="Guillermo Vásquez · Ingeniero de Software" width="100%" />
 </p>
 
 <p align="center">
@@ -18,28 +17,19 @@
 
 ## Sobre mí
 
-Soy ingeniero de software recién graduado y busco mi **primer empleo en desarrollo de software**.
+Soy Guillermo Vásquez, Ingeniero de Software. Antes de dedicarme al software pasé más de una década en la electrónica, diagnosticando sistemas de energía que protegen operaciones críticas.
 
-Desarrollo con **Angular y TypeScript** y hago proyectos de **IoT con ESP32**. Me importa que lo que construyo sea claro para quien lo usa, que esté probado y que explique qué falló y cómo lo resolví.
-
-Antes trabajé más de 10 años en electrónica, y eso me ayuda a entender cómo se comporta el software cuando depende de un equipo real.
+Hoy desarrollo aplicaciones web con **Angular y TypeScript** y proyectos **IoT con ESP32**. Mi punto fuerte es ver el sistema completo: entiendo tanto el hardware como el software que lo controla, y abordo cada problema con el hábito de planificar antes de ejecutar.
 
 ---
 
 ## Dónde puedo aportar
 
-<table width="100%">
-  <tr>
-    <td valign="top" width="55%">
-<b>Desarrollo frontend</b> — Angular y TypeScript, con validación de datos y pruebas<br><br>
-<b>IoT y sistemas embebidos</b> — del dispositivo (ESP32) al backend<br><br>
-<b>Documentación honesta</b> — explico qué hace el proyecto, qué falló y qué falta
-</td>
-    <td valign="top" width="45%" align="center">
-      <img src="https://raw.githubusercontent.com/guillermoSoftwareEngineer/assets/main/gift/githubReadmeconLogo.gif" width="90%" />
-    </td>
-  </tr>
-</table>
+| Área | Qué aporto |
+|---|---|
+| **Desarrollo frontend** | Angular y TypeScript, con validación de datos y pruebas automatizadas |
+| **IoT y sistemas embebidos** | Del dispositivo (ESP32) al backend y a los reportes |
+| **Integración hardware y software** | Software que entiende cómo se comporta el equipo real del que depende |
 
 ---
 
@@ -63,8 +53,8 @@ Lo que uso en mis proyectos:
 Estoy aprendiendo:
 
 <p>
-  <img src="https://img.shields.io/badge/Python_(básico)-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_(básico)-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
 ---
@@ -72,10 +62,10 @@ Estoy aprendiendo:
 ## Proyectos destacados
 
 **[Calculadora de sistemas eléctricos](https://guillermosoftwareengineer.github.io/calculadora2025/#/)** · [Código](https://github.com/guillermoSoftwareEngineer/calculadora2025)
-Aplicación web para resolver magnitudes de circuitos monofásicos y trifásicos, factor de potencia y reactancias. Angular 17 y TypeScript, con validación de entradas y pruebas con Jasmine y Karma. Nació de cálculos que necesitaba en mi trabajo.
+Resuelve circuitos monofásicos y trifásicos, factor de potencia, impedancia y reactancias. Tiene selector de unidades, signo según el tipo de carga y un modo "Buscar por datos" que muestra todo lo que se puede calcular y avisa cuando los datos no son coherentes. Angular 17 y TypeScript, con más de 900 pruebas automatizadas y resultados contrastados con ejemplos de Kuphaldt, Fiore y OpenStax.
 
-**[GTech·Device — Control de acceso RFID con ESP32](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)** · [Versión 2, en desarrollo](https://github.com/guillermoSoftwareEngineer/gtech-device-v2)
-Simulado en Wokwi. El ESP32 valida tarjetas RFID, envía cada evento por HTTP a Google Apps Script y lo registra en Google Sheets, con un panel web y reportes en PDF con Python. La versión 2 agrega una máquina de estados, una cola de eventos en memoria y tarjetas guardadas en EEPROM.
+**[GTech·Device: control de acceso RFID con ESP32](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)**
+Simulado en Wokwi. El ESP32 valida tarjetas RFID, envía cada evento por HTTP a Google Apps Script y lo registra en Google Sheets, con un panel web y reportes en PDF con Python. La versión 2, en desarrollo, agrega una máquina de estados, una cola de eventos en memoria y tarjetas guardadas en EEPROM.
 
 **[Portafolio técnico 2026](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)** · [Código](https://github.com/guillermoSoftwareEngineer/architect_portfolio_2026)
 Next.js, React y three.js. Reúne mis proyectos con su bitácora de desarrollo.
@@ -84,7 +74,7 @@ Next.js, React y three.js. Reúne mis proyectos con su bitácora de desarrollo.
 
 ## Hablemos
 
-Busco mi primer empleo como desarrollador de software: frontend, IoT o integración de hardware y software. Si tu equipo contrata perfiles junior y valora a alguien que entiende el hardware y el software, con gusto conversamos.
+Busco un cargo como desarrollador de software en frontend, IoT o integración de hardware y software. Si tu equipo valora a alguien que entiende tanto el hardware como el software, conversemos.
 
 <p>
 <b>Correo:</b> <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a><br>
@@ -102,26 +92,25 @@ Busco mi primer empleo como desarrollador de software: frontend, IoT o integraci
 
 ### About me
 
-I'm a recently graduated software engineer looking for my **first software development job**.
+I'm Guillermo Vásquez, a Software Engineer. Before moving into software I spent more than a decade in electronics, diagnosing power systems that protect critical operations.
 
-I build with **Angular and TypeScript** and work on **IoT projects with ESP32**. I care that what I build is clear to its users, tested, and explains what failed and how I fixed it.
-
-Before that I spent more than 10 years in electronics, which helps me understand how software behaves when it depends on real equipment.
+Today I build web applications with **Angular and TypeScript** and **IoT projects with ESP32**. My strength is seeing the whole system: I understand both the hardware and the software that controls it, and I approach every problem with the habit of planning before executing.
 
 ### Featured projects
 
 **[Electrical systems calculator](https://guillermosoftwareengineer.github.io/calculadora2025/#/)** · [Code](https://github.com/guillermoSoftwareEngineer/calculadora2025)
-A web app for single-phase and three-phase circuits, power factor and reactances. Angular 17 and TypeScript, with input validation and tests with Jasmine and Karma. It grew out of calculations I needed at work.
+Solves single-phase and three-phase circuits, power factor, impedance and reactances. It has a unit selector, sign handling by load type and a "Search by data" mode that shows everything that can be calculated and warns when the data is inconsistent. Angular 17 and TypeScript, with more than 900 automated tests and results checked against examples from Kuphaldt, Fiore and OpenStax.
 
-**[GTech·Device — RFID access control with ESP32](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)** · [Version 2, in progress](https://github.com/guillermoSoftwareEngineer/gtech-device-v2)
-Simulated in Wokwi. The ESP32 validates RFID cards, sends each event over HTTP to Google Apps Script and logs it in Google Sheets, with a web dashboard and PDF reports in Python. Version 2 adds a state machine, an in-memory event queue and cards stored in EEPROM.
+**[GTech·Device: RFID access control with ESP32](https://github.com/guillermoSoftwareEngineer/esp32-rfid-iot-telemetry)**
+Simulated in Wokwi. The ESP32 validates RFID cards, sends each event over HTTP to Google Apps Script and logs it in Google Sheets, with a web dashboard and PDF reports in Python. Version 2, in progress, adds a state machine, an in-memory event queue and cards stored in EEPROM.
 
 **[2026 Technical Portfolio](https://guillermosoftwareengineer.github.io/architect_portfolio_2026/)** · [Code](https://github.com/guillermoSoftwareEngineer/architect_portfolio_2026)
 Next.js, React and three.js. My projects with their development logs.
 
 ### Let's talk
 
-I'm looking for my first job as a software developer: frontend, IoT or hardware–software integration.
+I'm looking for a software developer role in frontend, IoT or hardware–software integration. If your team values someone who understands both the hardware and the software, let's talk.
+
 <b>Email:</b> <a href="mailto:guillermovasbendev@gmail.com">guillermovasbendev@gmail.com</a> · <b>LinkedIn:</b> https://www.linkedin.com/in/guillermovasbendev/
 
 </details>
